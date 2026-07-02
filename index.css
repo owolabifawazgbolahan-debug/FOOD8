@@ -1,0 +1,160 @@
+.hero{
+    background:#FFECCC;
+}
+
+.logo{
+    width:42px;
+    height:42px;
+    background:#FDB515;
+}
+
+.order-btn{
+    color:#4C3100;
+    background-color: #FFA500;
+}
+
+.order-btn:hover{
+    color:#fff;
+}
+
+.icon-circle{
+    width:90px;
+    height:90px;
+    background:#F9A602;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon-circle img{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+}
+
+.card{
+    border-radius:12px;
+}
+
+.hero-image{
+    max-width:500px;
+}
+
+.product-img{
+    height:300px;
+    object-fit:cover;
+}
+
+.food-item{
+    background:#fff;
+    overflow:hidden;
+}
+
+.food-picture{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.food-content{
+    min-height:180px;
+}
+
+.cart-button{
+    background:#F7A600;
+    color:black;
+    border:none;
+}
+
+.cart-button:hover{
+    background:#df9800;
+    color:#fff;
+}
+
+.btn-warning{
+    background:#FFA500;
+    border:none;
+    color:black;
+}
+
+.delivery-section{
+    background:#A88456;
+}
+
+.newsletter-section{
+    background:#F8EEEE;
+}
+
+.delivery-image{
+    max-width:320px;
+}
+
+.spaghetti-image{
+    max-width:350px;
+}
+
+.order-btn,
+.subscribe-btn{
+    background:#F7A600;
+    color:#fff;
+    border:none;
+}
+
+.order-btn:hover,
+.subscribe-btn:hover{
+    background:#DD9800;
+    color:#fff;
+}
+
+.email-box{
+    max-width:320px;
+}
+
+.footer-top{
+    background:#A88456;
+}
+
+.footer-bottom{
+    background:#5B3A18;
+}
+
+.footer-link{
+    color:#222;
+    font-weight:500;
+}
+
+.footer-link:hover{
+    color:#fff;
+}
+
+.footer-icon{
+    color:#222;
+    font-size:25px;
+    margin:0 18px;
+    text-decoration:none;
+}
+
+.footer-icon:hover{
+    color:#fff;
+}
+
+.btn-warning:hover{
+    background:#dd9800;
+    color:#fff;
+}
+
+@media (max-width:992px){
+.hero{
+text-align:center;
+}
+}
+
+@media (max-width:576px){
+.hero h1{
+font-size:2rem;
+}
+.hero-image{
+max-width:300px;
+}
+}
